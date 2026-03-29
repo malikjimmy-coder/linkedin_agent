@@ -1,0 +1,54 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Virtual environment ──────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─── Environment / secrets ────────────────────────────────
+.env
+*.env
+!.env.example
+
+# ─── Database & vector store ──────────────────────────────
+memory/jobs.db
+memory/chroma_db/
+
+# ─── Logs & screenshots ───────────────────────────────────
+logs/
+
+# ─── Job CSV output files ─────────────────────────────────
+jobs_*.csv
+results_*.csv
+
+# ─── LinkedIn session (contains your auth cookies) ────────
+/tmp/linkedin-agent-session/
+linkedin_session.json
+
+# ─── Old nested repo (can be deleted) ────────────────────
+linkedin-agent/
+
+# ─── macOS ────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ─── IDEs ─────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ─── Pytest / coverage ────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/

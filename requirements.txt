@@ -1,0 +1,31 @@
+# LinkedIn Agent — install with: pip install -r requirements.txt
+
+# ─── Core ─────────────────────────────────────────────
+langgraph>=0.1.0
+langchain>=0.2.0
+
+# ─── Browser automation ───────────────────────────────
+playwright>=1.44.0
+# After install run: playwright install chromium
+
+# ─── Scraping ─────────────────────────────────────────
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+
+# ─── Vector store (no torch needed) ───────────────────
+chromadb>=0.5.0
+
+# ─── Config ───────────────────────────────────────────
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# ─── Dashboard ────────────────────────────────────────
+streamlit>=1.35.0
+
+# ─── LLM providers (install what you use) ─────────────
+# For Ollama: no pip package needed — just install from https://ollama.com
+# anthropic>=0.25.0    # only if LLM_PROVIDER=anthropic
+# openai>=1.30.0       # only if LLM_PROVIDER=openai
+
+# ─── numpy pinned to avoid chromadb conflict ──────────
+"numpy<2"
